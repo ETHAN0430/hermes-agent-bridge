@@ -4,3 +4,5 @@
 !LICENSE
 !requirements.txt
 !.gitignore
+!plugin/
+!plugin/plugin.yaml

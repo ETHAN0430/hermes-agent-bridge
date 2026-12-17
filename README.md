@@ -1,5 +1,7 @@
 # Hermes Agent Bridge
 
+For the optional Hermes `/feishu-dm` command, see [the plugin](plugin/README.md). It needs the local companion below, but not the custom model profile.
+
 Use an existing Feishu bot conversation as a text-only Hermes profile. Windows preview, MIT. This is an independent local adapter, not an official plugin or a hosted service.
 
 **Hermes → localhost Chat Completions → Feishu user OAuth → existing bot DM.** No extra inference in the adapter. It sends as you. No group fallback. The target must reply to the specific message using Feishu's reply feature.

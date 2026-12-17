@@ -1,0 +1,7 @@
+name: hermes-agent-bridge
+version: "0.1.0"
+author: ETHAN0430
+description: Send a Feishu bot DM as your user via the separately configured loopback bridge.
+requires_hermes: ">=1.0.4"
+provides_commands: [feishu-dm]
+requires_env: [FEISHU_BRIDGE_ROUTE_KEY]

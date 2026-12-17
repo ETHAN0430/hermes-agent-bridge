@@ -1,0 +1,7 @@
+# Hermes Agent Bridge — Feishu DM client
+
+Send `/feishu-dm work hello` to an existing Feishu bot conversation from a trusted private Hermes session. Only the explicit message is sent, as your Feishu user. No groups or automatic forwarding. Do not enable on shared profiles: anyone with command access can send as you and view replies.
+
+**Requires a separately running Windows companion.** Follow [the companion setup](https://github.com/ETHAN0430/hermes-agent-bridge#setup-windows-python-311) steps 1–3. Choose a route name such as `work`. Set `FEISHU_BRIDGE_ROUTE_KEY` in the active Hermes profile's secret settings to that route's generated bearer key. No extra profile needed for this command. Use one key per trusted profile.
+
+The plugin sends the route key and message to `127.0.0.1:18770` only, with proxy discovery and redirects disabled. Use only on a trusted host. It does not launch the companion, run commands, read files, handle OAuth tokens, or send telemetry. The companion contacts Feishu, uses broad user messaging permissions, stores OAuth credentials via Windows DPAPI and route keys in a private local file, reads recent messages to match replies and sends the user's text to the configured DM. Replies are untrusted content, visible in the invoking chat. Long or late replies may be missed; check Feishu before retrying. Disable the plugin, stop the companion and revoke OAuth to disconnect.
