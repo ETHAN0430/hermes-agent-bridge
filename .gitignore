@@ -1,0 +1,6 @@
+*
+!*.py
+!README.md
+!LICENSE
+!requirements.txt
+!.gitignore
